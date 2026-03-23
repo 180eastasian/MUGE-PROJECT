@@ -1,0 +1,83 @@
+.head {
+  width: 192vh;
+  background-color: rgb(67, 62, 62);
+  color: black;
+  font-size: 100px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+body {
+  background-color: rgb(102, 88, 88);
+}
+.Reading {
+  margin-top: 100px;
+  border-radius: 20px;
+  width: 192bh;
+  height: 80px;
+  font-size: 30px;
+  background-color: rgb(95, 28, 28);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  border: solid black;
+}
+.listen {
+  margin-top: 100px;
+  border-radius: 20px;
+  width: 192bh;
+  height: 80px;
+  font-size: 30px;
+  background-color: rgb(95, 28, 28);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  border: solid black;
+}
+.read {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.mock {
+  width: 400px;
+  height: 50px;
+  border-radius: 30px;
+  background-color: rgb(50, 10, 10);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  transition: transform 0.5s ease-in-out;
+}
+
+a:visited {
+  color: red;
+}
+
+a:link {
+  color: black;
+}
+body::selection {
+  color: red;
+}
+.mock:hover {
+  transform: scale(1.2);
+}
+.info {
+  width: 192vh;
+  background-color: black;
+  color: white;
+  font-size: x-large;
+  display: flex;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+.zurag {
+  width: 300px;
+  height: 300px;
+}
+h1 {
+  font-weight: bold;
+}
